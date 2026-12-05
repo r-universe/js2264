@@ -1,4 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/js2264/js2264.r-universe.dev
 	branch = HEAD
+[submodule "chromosomix"]
+	path = chromosomix
+	url = https://github.com/js2264/chromosomix
+	subdir = widgets/r
